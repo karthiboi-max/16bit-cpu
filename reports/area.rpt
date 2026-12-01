@@ -1,0 +1,23 @@
+****************************************
+Report : area
+Design : cpu_top
+Version: W-2024.09-SP2
+Date   : Tue Dec  1 13:18:19 2026
+****************************************
+
+Number of ports:                           13
+Number of nets:                            53
+Number of cells:                           49
+Number of combinational cells:             41
+Number of sequential cells:                 8
+Number of macros/black boxes:               0
+Number of buf/inv:                         25
+Number of references:                      16
+
+Combinational area:                     13.41
+Buf/Inv area:                            7.64
+Noncombinational area:                  10.39
+Macro/Black Box area:                    0.00
+
+Total cell area:                        23.80
+1

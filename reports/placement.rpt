@@ -1,0 +1,29 @@
+Information: The command 'report_placement' cleared the undo history. (UNDO-016)
+****************************************
+Report : report_placement
+Design : cpu_top
+Version: W-2024.09-SP2
+Date   : Tue Dec  1 13:18:19 2026
+****************************************
+  ==================
+  Note: Including violations of fixed cells or between fixed pairs of cells. 
+        To ignore violations of / between fixed cells, enable -ignore_fixed. 
+  ==================
+
+  Wire length report (all)
+  ==================
+  wire length in design cpu_top: 152.823 microns.
+  wire length in design cpu_top (see through blk pins): 152.823 microns.
+
+  Physical hierarchy violations report
+  ====================================
+  Violations in design cpu_top:
+     0 cells have placement violation.
+
+  Voltage area violations report
+  ====================================
+  Voltage area placement violations in design cpu_top:
+     0 cells placed outside the voltage area which they belong to.
+
+Information: Default error view cpu_top_dpplace.err is created in GUI error browser. (DPP-054)
+1

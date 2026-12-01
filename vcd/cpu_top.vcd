@@ -1,0 +1,152 @@
+$date
+	Tue Dec  1 10:53:56 2026
+$end
+
+$version
+	Synopsys VCS version W-2024.09-SP2_Full64
+$end
+
+$timescale
+	1ps
+$end
+
+$comment Csum: 1 85eed442fae42256 $end
+
+
+$scope module tb_cpu_top $end
+$var reg 1 ! clk $end
+$var reg 1 " reset $end
+$var wire 8 # PC [7:0] $end
+$var wire 1 $ HALTED $end
+$var integer 32 % errors $end
+$var integer 32 & cycles $end
+
+$scope module DUT $end
+$var wire 1 ' clk $end
+$var wire 1 ( reset $end
+$var reg 8 ) PC [7:0] $end
+$var reg 1 * HALTED $end
+$var wire 16 + instruction [15:0] $end
+$var wire 4 , opcode [3:0] $end
+$var wire 3 - rd [2:0] $end
+$var wire 3 . rs [2:0] $end
+$var wire 3 / rt [2:0] $end
+$var wire 1 0 REG_WRITE $end
+$var wire 1 1 MEM_READ $end
+$var wire 1 2 MEM_WRITE $end
+$var wire 4 3 ALU_CTRL [3:0] $end
+$var wire 1 4 HALT $end
+$var wire 16 5 A [15:0] $end
+$var wire 16 6 B [15:0] $end
+$var wire 16 7 ALU_OUT [15:0] $end
+$var wire 1 8 ZERO $end
+$var wire 1 9 CARRY $end
+$var integer 32 : i $end
+
+$scope module CU $end
+$var wire 4 ; OPCODE [3:0] $end
+$var reg 1 < REG_WRITE $end
+$var reg 1 = MEM_READ $end
+$var reg 1 > MEM_WRITE $end
+$var reg 4 ? ALU_CTRL [3:0] $end
+$var reg 1 @ HALT $end
+$upscope $end
+
+
+$scope module ALU $end
+$var wire 16 5 A [15:0] $end
+$var wire 16 6 B [15:0] $end
+$var wire 4 3 ALU_CTRL [3:0] $end
+$var reg 16 A ALU_OUT [15:0] $end
+$var wire 1 8 ZERO $end
+$var reg 1 B CARRY $end
+$var reg 17 C TEMP [16:0] $end
+$upscope $end
+
+$upscope $end
+
+$upscope $end
+
+$enddefinitions $end
+
+#0
+$dumpvars
+0B
+09
+0@
+0=
+0>
+0<
+0*
+1(
+04
+0$
+01
+02
+00
+18
+0!
+1"
+b0000000000000000 5
+b0000 3
+b0000000000000000 7
+b0000000000000000 A
+b0000000000000000 6
+b0000 ?
+b00000000 )
+b0000 ;
+b00000000 #
+b00000000000000000 C
+b00000000000000000000000000000000 &
+b00000000000000000000000000000000 %
+b00000000000000000000000000001000 :
+b0000000000000000 +
+b0000 ,
+b000 -
+b000 .
+b000 /
+0'
+$end
+#5000
+1!
+1'
+#10000
+0!
+0'
+#15000
+1!
+1'
+#20000
+0!
+0'
+#25000
+1!
+1'
+#30000
+0!
+0'
+0"
+0(
+#35000
+1!
+1'
+b00000001 )
+b00000001 #
+b1111000000000000 +
+b1111 ,
+b1111 ;
+1@
+14
+#40000
+0!
+0'
+b00000000000000000000000000000001 &
+#45000
+1!
+1'
+1*
+1$
+#50000
+0!
+0'
+b00000000000000000000000000000010 &

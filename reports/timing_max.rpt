@@ -1,0 +1,44 @@
+Warning: Scenario BEST is not configured for setup analysis: skipping. (UIC-058)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+Design : cpu_top
+Version: W-2024.09-SP2
+Date   : Tue Dec  1 13:18:20 2026
+****************************************
+
+  Startpoint: PC_reg[0] (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: PC[0] (output port clocked by CLK)
+  Mode: WORST
+  Corner: WORST
+  Scenario: WORST
+  Path Group: **reg2out_default**
+  Path Type: max
+
+  Point                                            Incr       Path  
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                            0.000      0.000
+  clock network delay (propagated)                 0.000      0.000
+
+  PC_reg[0]/CK (SAEDLVT14_FSDPRBQ_V2LP_2)          0.000      0.000 r
+  PC_reg[0]/Q (SAEDLVT14_FSDPRBQ_V2LP_2)           0.030      0.030 r
+  ropt_h_inst_1773/X (SAEDLVT14_BUF_S_0P5)         0.178      0.208 r
+  PC[0] (out)                                      0.001      0.209 r
+  data arrival time                                           0.209
+
+  clock CLK (rise edge)                           10.000     10.000
+  clock network delay (propagated)                 0.000     10.000
+  clock uncertainty                               -0.200      9.800
+  output external delay                           -1.000      8.800
+  data required time                                          8.800
+  --------------------------------------------------------------------------
+  data required time                                          8.800
+  data arrival time                                          -0.209
+  --------------------------------------------------------------------------
+  slack (MET)                                                 8.592
+
+
+1

@@ -1,0 +1,51 @@
+Warning: Scenario WORST is not configured for hold analysis: skipping. (UIC-058)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 1
+        -report_by design
+Design : cpu_top
+Version: W-2024.09-SP2
+Date   : Tue Dec  1 13:18:19 2026
+****************************************
+
+  Startpoint: PC_reg[2] (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: PC_reg[2] (rising edge-triggered flip-flop clocked by CLK)
+  Mode: BEST
+  Corner: BEST
+  Scenario: BEST
+  Path Group: CLK
+  Path Type: min
+
+  Point                                            Incr       Path  
+  --------------------------------------------------------------------------
+  clock CLK (rise edge)                            0.000      0.000
+  clock network delay (propagated)                 0.000      0.000
+
+  PC_reg[2]/CK (SAEDLVT14_FSDPRBQ_V2LP_2)          0.000      0.000 r
+  PC_reg[2]/Q (SAEDLVT14_FSDPRBQ_V2LP_2)           0.075      0.075 f
+  ctmTdsLR_2_1749/X (SAEDLVT14_INV_0P5)            0.016      0.090 r
+  copt_gre_h_inst_1764/X (SAEDLVT14_DEL_R2V2_1)    0.028      0.118 r
+  ctmTdsLR_1_1748/X (SAEDLVT14_AOI21_0P75)         0.009      0.127 f
+  copt_gre_h_inst_1771/X (SAEDLVT14_DEL_R2V2_1)    0.020      0.147 f
+  copt_gre_h_inst_1772/X (SAEDLVT14_DEL_R2V2_1)    0.021      0.168 f
+  copt_gre_h_inst_1770/X (SAEDLVT14_DEL_R2V2_1)    0.020      0.188 f
+  ropt_h_inst_1775/X (SAEDLVT14_DEL_R2V2_1)        0.019      0.207 f
+  PC_reg[2]/D (SAEDLVT14_FSDPRBQ_V2LP_2)           0.000      0.207 f
+  data arrival time                                           0.207
+
+  clock CLK (rise edge)                            0.000      0.000
+  clock network delay (propagated)                 0.000      0.000
+  PC_reg[2]/CK (SAEDLVT14_FSDPRBQ_V2LP_2)          0.000      0.000 r
+  clock uncertainty                                0.200      0.200
+  library hold time                               -0.001      0.199
+  data required time                                          0.199
+  --------------------------------------------------------------------------
+  data required time                                          0.199
+  data arrival time                                          -0.207
+  --------------------------------------------------------------------------
+  slack (MET)                                                 0.008
+
+
+1

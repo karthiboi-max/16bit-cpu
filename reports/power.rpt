@@ -1,0 +1,52 @@
+****************************************
+Report : power
+        -significant_digits 2
+Design : cpu_top
+Version: W-2024.09-SP2
+Date   : Tue Dec  1 13:18:20 2026
+****************************************
+Information: Activity for scenario WORST was cached, no propagation required. (POW-005)
+Mode: WORST
+Corner: WORST
+Scenario: WORST
+Voltage: 0.71
+Temperature: 125.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1pF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.00 (default)
+VSS (ground) probability 1.00 (default)
+
+  Cell Internal Power    = 1.86e+06 pW ( 55.6%)
+  Net Switching Power    = 1.49e+06 pW ( 44.4%)
+Total Dynamic Power      = 3.34e+06 pW (100.0%)
+
+Cell Leakage Power       = 2.88e+06 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+memory                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+black_box                 0.00e+00               0.00e+00               1.48e-10               1.48e-10    (  0.0%)         
+clock_network             1.35e+06               0.00e+00               0.00e+00               1.35e+06    ( 21.6%)        i
+register                  1.18e+05               6.26e+05               1.67e+06               2.42e+06    ( 38.9%)         
+sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+combinational             3.93e+05               8.59e+05               1.20e+06               2.46e+06    ( 39.5%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                     1.86e+06 pW            1.49e+06 pW            2.88e+06 pW            6.22e+06 pW
+1
